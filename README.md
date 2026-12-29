@@ -10,7 +10,7 @@ An interactive 4-page Power BI dashboard analyzing restaurant sales, orders, pro
 
 | **Performance Analysis** | **Insights & Recommendations** |
 | --- | --- |
-| ![Performance Analysis](performance_analysis.png) | ![Insights and Recommendations](insights_recommendations.png) |
+| ![Performance Analysis](performance_analysis.png) | ![Insights and Recommendations](Insights_Recommendations.png) |
 
 ## Dataset
 
