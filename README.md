@@ -67,4 +67,23 @@ Highlights important business findings and provides actionable recommendations t
 ## Business Recommendations
 
 - Investigate declining contribution margins across online ordering platforms.
-- Focus
+- Focus on improving profitability in underperforming cities.
+- Promote high-margin food categories to improve overall profitability.
+- Encourage direct orders to reduce dependency on third-party platforms.
+- Monitor monthly sales and order trends to identify business opportunities.
+
+## Skills Demonstrated
+
+Data cleaning, data transformation, data modeling, DAX measures, KPI development, Power BI dashboard design, data visualization, profitability analysis and business insight generation.
+
+## How to Open
+
+Download `Restaurant_Dashboard.pbix` from this repository and open it using Power BI Desktop.
+
+## Author
+
+**Nerella Pavithra**
+
+Aspiring Data Analyst | Power BI | SQL | Python | Excel
+
+[LinkedIn Profile](https://www.linkedin.com/in/nerella-pavithra-73310b306)
